@@ -1,163 +1,155 @@
-# 心测 · 趣味心理测试平台
+<div align="center">
 
-> 一个基于 uni-app + NestJS 的开源趣味心理测试平台，支持 50+ 款测试，科学量表与趣味问卷双轨并行，每次测试自动生成专属长图报告与分享海报。
+# 🎁 人格盲盒
 
-中文文档 ｜ [部署说明](#部署)
+**抽一个，看看今天你是哪一款人。**
+
+51 款测试 · 3 分钟出结果 · 一键生成长图 · 发朋友圈就有人来问链接
+
+[🎲 立即开盒](#-快速开始) · [🤝 欢迎共建](#-欢迎共建) · [📖 文档](#-目录结构)
+
+</div>
 
 ---
 
-## 功能特性
+## 为什么是「盲盒」
 
-- **50+ 款测试**：覆盖人格、职业兴趣、关系、情绪、IP 人格、玄学原型等多品类
-- **科学量表**：大五人格（BFI-44 / BFI-120）、依恋风格、PHQ-9、GAD-7、霍兰德职业兴趣等
-- **趣味测试**：SBTI 自嘲版 MBTI、封神人格、山海经神兽、奶茶人格、emo 指数等 40+ 款
-- **专业报告**：每次作答自动生成成就徽章、属性面板、本命 CP、网友锐评、趣味运势、心理学小课堂、分享金句
-- **H5 分享海报**：Canvas 绘制、含成就徽章行与动态分享钩子
-- **双人契合度**：通过邀请链接匹配，对比维度差异
-- **双端支持**：H5 + 微信小程序（uni-app）
-- **科学 / 临床量表保护**：题目好玩化改写仅针对趣味测试，科学与临床量表题目一律不改
+因为**人最上瘾的，是不知道自己会抽到哪一款**。
+
+- 🎰 **不知道结果** —— 每道题都在拆一层包装，最后「啪」地开出一个人格标签
+- 🏷️ **标签能炫耀** —— 「我是 🦊 灵狐」「我是 emo 黑洞」「我舔狗指数 92%」
+- 📸 **结果能晒** —— 自动生成一张长图，带稀有度、成就徽章、本命 CP、网友锐评
+- 🔗 **晒了有人来** —— 朋友看到就想测，测完又晒，链路自己转起来
+
+一句话：**这不是一份问卷，是一个能发朋友圈的心理盲盒机。**
+
+---
+
+## 里面有什么
+
+### 🧩 51 款，总有一款戳你
+
+| 分类 | 代表款 |
+|---|---|
+| **人格** | 16 型人格 · 大五人格 · 九型人格 · 灵魂动物 · 色彩人格 · 封神人格 · 山海经神兽 |
+| **关系** | 灵魂伴侣匹配 · 情侣默契度 · 恋爱观 · 恋爱脑指数 · 纯爱浓度 · 舔狗指数 |
+| **职业** | 霍兰德职业兴趣 · 摸鱼段位 · 拖延症拯救 · 决策风格 |
+| **情绪** | emo 指数 · 精神内耗 · 社恐指数 · 讨好型人格 · 情绪电量 |
+| **玄学 / IP** | 塔罗人格牌 · 内在原型 · 哈利波特分院 · 三国 / 水浒 / 西游 / 甄嬛传 · SBTI 抽象人格 |
+| **能力** | 反应速度 · 记忆力 · 词汇量 · 心理年龄 |
+
+### 🎨 一份报告，八种爽点
+
+每次答完，自动生成：
+
+```
+🎴 人格大字 + 稀有度徽章（SSR / SR / R）
+🏅 成就徽章        ⚔️ 属性面板 + 综合战力
+💞 本命 CP / 相爱相杀      💬 网友锐评（嘴替）
+🔮 趣味运势        📚 心理学小课堂（正经知识）
+📊 雷达图 / 维度条        ✍️ 一句能直接复制的分享金句
+```
+
+### 📸 一张长图，替你说话
+
+Canvas 现场绘制分享海报：**大字标签 + 稀有度 + 成就徽章行 + 二维码**，保存即发。
+
+### 👯 双人契合度
+
+甩个邀请链接给 TA，两边答完，出一份「你俩到底合不合」的对照报告。
+
+---
 
 ## 技术栈
 
 | 层 | 技术 |
 |---|---|
-| 前端 | uni-app · Vue 3 · TypeScript · UnoCSS |
+| 前端 | uni-app · Vue 3 · TypeScript · UnoCSS（一套代码，H5 + 微信小程序） |
 | 后端 | NestJS · TypeORM · SQLite（可换 MySQL） |
-| 构建 | Vite · HBuilderX / uni CLI |
-| 测试 | Jest (backend) · vue-tsc + ESLint (frontend) |
+| 报告 | 自研渲染引擎：15 种内容块自由组合 |
+| 测试 | Jest（后端）· vue-tsc + ESLint（前端）· GitHub Actions CI |
 
-## 目录结构
+---
 
-```
-psych-test/
-├── backend/           # NestJS 后端（API + 报告引擎 + 题库 seed）
-│   ├── src/           # 业务代码
-│   ├── seed/          # 题库 seed 数据与 registry
-│   ├── ops/           # 运维脚本（备份、E2E 验证）
-│   └── .env.example   # 环境变量示例
-├── frontend/          # uni-app 前端（H5 + 微信小程序）
-│   ├── src/           # 页面与组件
-│   └── .env.example   # 前端环境变量示例
-├── docs/
-│   ├── research/      # 技术调研文档
-│   └── *.md           # 开发过程文档
-├── scripts/
-│   └── deploy.sh      # 一键部署脚本（需配置 DEPLOY_HOST）
-├── .env.example       # 配置说明（指引）
-└── README.md
-```
+## 🚀 快速开始
 
-## 快速开始
-
-### 前置要求
-
-- Node.js 22+（见 `.nvmrc`）
-- npm 9+
-
-### 后端
+**前置**：Node.js 22+（见 `.nvmrc`）
 
 ```bash
+# 1. 后端
 cd backend
-
-# 安装依赖
 npm install
+cp .env.example .env        # 至少填 JWT_SECRET
+npx ts-node seed/import-seed.ts   # 导入 51 款题库
+npm run start:dev           # http://localhost:3200
 
-# 配置环境变量
-cp .env.example .env
-# 编辑 .env，至少填写 JWT_SECRET
-
-# 导入题库
-npx ts-node seed/import-seed.ts
-
-# 开发模式
-npm run start:dev
-
-# 或生产构建
-npm run build && npm run start:prod
-```
-
-### 前端
-
-```bash
+# 2. 前端（另开终端）
 cd frontend
-
-# 安装依赖
 npm install
-
-# H5 开发
-npm run dev:h5
-
-# 微信小程序开发（需已安装微信开发者工具）
-npm run dev:mp-weixin
-
-# 生产构建
-npm run build:h5
+npm run dev:h5              # H5 开发
+npm run dev:mp-weixin       # 微信小程序（需开发者工具）
 ```
 
-## 环境变量
+---
 
-### 后端（`backend/.env`）
+## 📁 目录结构
 
-| 变量 | 说明 | 默认值 |
-|---|---|---|
-| `PORT` | 监听端口 | `3200` |
-| `NODE_ENV` | 环境 | `development` |
-| `JWT_SECRET` | **必填**，JWT 签名密钥 | — |
-| `JWT_EXPIRES_IN` | Token 有效期 | `7d` |
-| `WX_APPID` | 微信小程序 AppID | — |
-| `WX_SECRET` | 微信小程序 Secret | — |
-| `AI_BASE_URL` | AI 接口地址（OpenAI 兼容） | `https://api.deepseek.com/v1` |
-| `AI_API_KEY` | AI API 密钥 | — |
-| `AI_MODEL` | 使用的模型 | `deepseek-chat` |
-| `ALLOWED_ORIGINS` | CORS 白名单（逗号分隔） | `http://localhost:5173,http://localhost:8090` |
-
-### 前端（`frontend/.env`）
-
-| 变量 | 说明 | 默认值 |
-|---|---|---|
-| `VITE_API_BASE` | API 基础路径 | `/api` |
-
-## 常用脚本
-
-```bash
-# 后端
-npm run build          # 编译 TypeScript
-npm run test           # Jest 单元测试
-npm run verify         # vue-tsc + ESLint
-
-# 前端
-npm run verify         # vue-tsc + ESLint
-
-# 题库导入（后端目录下执行）
-npx ts-node seed/import-seed.ts
+```
+人格盲盒/
+├── backend/            # NestJS 后端
+│   ├── src/            # API + 报告引擎 + 计分
+│   ├── seed/           # 51 款题库 seed（加一款测试 = 加一个文件）
+│   └── ops/            # 运维 / E2E 脚本
+├── frontend/           # uni-app 前端（H5 + 小程序）
+│   └── src/
+│       ├── pages/      # 首页 / 答题 / 结果 / 契合度 / 图鉴
+│       ├── components/ # 报告块 + 图表 + 海报
+│       └── utils/      # 分享海报绘制
+├── docs/               # 调研与开发文档
+├── scripts/deploy.sh   # 一键部署
+└── .github/workflows/  # CI
 ```
 
-## 部署
+---
 
-参考 `scripts/deploy.sh`，需要：
+## 🤝 欢迎共建
 
-1. 一台可 SSH 访问的 Linux 服务器，已安装 Node.js 22+ 与 PM2
-2. 配置 SSH 免密登录（或 ssh-agent）
-3. 设置 `DEPLOY_HOST` 环境变量
+**这个项目最缺的不是代码，是好玩的点子。**
 
-```bash
-# 配置部署目标（填你的服务器 user@host 或 ssh alias）
-export DEPLOY_HOST=user@your-server.com
-export SITE_URL=https://your-domain.com   # 可选，用于提示打印
+我们尤其欢迎这些贡献：
 
-# 首次部署（安装依赖）
-./scripts/deploy.sh --deps
+| 你可以贡献 | 怎么做 |
+|---|---|
+| 🎲 **一款新测试** | 在 `backend/seed/` 加一个 seed 文件 + `registry.ts` 登记，PR 即可（详见 [CONTRIBUTING.md](CONTRIBUTING.md)） |
+| ✍️ **更好玩的题目** | 现有趣味测试的题目改写（只改文案、不动计分，欢迎脑洞） |
+| 🎨 **更好看的报告块** | `frontend/src/components/report-blocks/` 加一种新块 |
+| 📸 **海报视觉** | 分享长图的排版、配色、装饰 |
+| 🐛 **修 bug / 提 issue** | 复现步骤 + 环境信息，我们认真看 |
+| 🌍 **翻译 / 文档** | README、报告文案多语言 |
 
-# 后续更新
-./scripts/deploy.sh
-```
+**内容底线**（很重要）：
+- 趣味测试须标注「仅供娱乐」
+- 情绪 / 心理向内容要**善意**，不污名化、不渲染焦虑
+- 科学量表（PHQ-9 / GAD-7 等）题目**不可随意改动**
 
-## 免责声明
+> 每一个被合并的 PR，都会出现在贡献者列表里。盲盒里会多一款你设计的人格 —— 这比 star 有意思。
 
-- 本平台内所有测试**仅供趣味自我探索与娱乐参考**，不构成任何心理健康诊断、医学建议或专业评估。
-- 科学量表（PHQ-9、GAD-7 等）的测评结果需由专业人士结合临床判断，请勿自行据此下结论。
-- 若您正处于心理困境，欢迎拨打全国心理援助热线 **12356**（24 小时）。
+---
 
-## 许可
+## ⚠️ 免责声明
 
-[MIT](LICENSE) © psych-test contributors
+- 全部测试**仅供趣味自我探索与娱乐参考**，不构成心理健康诊断、医学建议或专业评估。
+- 科学量表结果需由专业人士结合临床判断，请勿自行据此下结论。
+- 如果你正处在心理困境中，请拨打全国心理援助热线 **12356**（24 小时）。
+
+---
+
+## 📄 许可
+
+[MIT](LICENSE) © 2024 人格盲盒 contributors
+
+<div align="center">
+
+**抽一个，看看你是哪一款。** 🎁
+
+</div>
