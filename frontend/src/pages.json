@@ -1,0 +1,126 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^app-icon": "@/components/AppIcon.vue",
+      "^avatar-box": "@/components/AvatarBox.vue",
+      "^radar-chart": "@/components/RadarChart.vue",
+      "^gauge-chart": "@/components/GaugeChart.vue",
+      "^ring-stat": "@/components/RingStat.vue",
+      "^report-blocks": "@/components/ReportBlocks.vue",
+      "^rb-(.*)": "@/components/report-blocks/rb-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "心测",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/quiz/index",
+      "style": {
+        "navigationBarTitleText": "正在测试",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/quiz-detail/index",
+      "style": {
+        "navigationBarTitleText": "测试介绍",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/result/index",
+      "style": {
+        "navigationBarTitleText": "测试结果",
+        "disableScroll": false
+      }
+    },
+    {
+      "path": "pages/match/index",
+      "style": {
+        "navigationBarTitleText": "契合度报告",
+        "disableScroll": false
+      }
+    },
+    {
+      "path": "pages/atlas/index",
+      "style": {
+        "navigationBarTitleText": "我的人格图鉴"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/history/index",
+      "style": {
+        "navigationBarTitleText": "我的测试记录",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/synthesis/index",
+      "style": {
+        "navigationBarTitleText": "综合人格档案"
+      }
+    },
+    {
+      "path": "pages/mood/index",
+      "style": {
+        "navigationBarTitleText": "心情打卡"
+      }
+    },
+    {
+      "path": "pages/cbt/index",
+      "style": {
+        "navigationBarTitleText": "情绪梳理"
+      }
+    },
+    {
+      "path": "pages/fortune/index",
+      "style": {
+        "navigationBarTitleText": "今日指引"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#6C6C77",
+    "selectedColor": "#D9B382",
+    "backgroundColor": "#0E0E13",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "心测",
+    "navigationBarBackgroundColor": "#0B0B0F",
+    "backgroundColor": "#0B0B0F",
+    "backgroundColorTop": "#0B0B0F",
+    "backgroundColorBottom": "#0B0B0F",
+    "rpxCalcMaxDeviceWidth": 500,
+    "rpxCalcBaseDeviceWidth": 500
+  }
+}

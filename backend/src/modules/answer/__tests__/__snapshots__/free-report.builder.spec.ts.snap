@@ -1,0 +1,1553 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`big5_120：两级报告（常模 + 降级） 常模分支：5 个 domain_facets 块 + 参照源声明 + 无自相矛盾 1`] = `
+[
+  {
+    "label": "热力感受者",
+    "subtitle": "在 女性 · 21–40 岁 的参照样本中，你的「神经质」相对突出、「宜人性」相对靠后",
+    "type": "hero",
+  },
+  {
+    "text": "我感受得比别人更深，也更容易被触动。",
+    "type": "tagline",
+  },
+  {
+    "items": [
+      {
+        "desc": "直来直去，不太会刻意讨好",
+        "head": "宜人性 · 相对均衡",
+        "kind": "peak",
+        "label": "最鲜明",
+      },
+      {
+        "desc": "多数时候平稳，压力大时会有波动",
+        "head": "神经质",
+        "kind": "gift",
+        "label": "签名天赋",
+      },
+      {
+        "desc": "直来直去，不太会刻意讨好",
+        "head": "留意「宜人性」",
+        "kind": "growth",
+        "label": "成长边界",
+      },
+    ],
+    "title": "核心速览",
+    "type": "insights",
+  },
+  {
+    "content": "标签只是入口，真正的你藏在细节里。综合你的作答，有几处"反差"想说给你听：
+· 你像定海神针，别人慌时你还在；偶尔，你也希望有人问一句"你还好吗"。
+· 你不爱绕弯子——那些嫌你"直"的人，其实最信得过你。
+· 你外表看起来云淡风轻，内心却住着一个对自己要求极高的完美主义者——很多纠结，你从不轻易说出口。
+——怎么样，是不是有那么一两句，像被说中了？😏",
+    "title": "深层侧写 · 冷读时刻",
+    "type": "text",
+  },
+  {
+    "dimensions": [
+      "neuroticism",
+      "extraversion",
+      "conscientiousness",
+      "openness",
+      "agreeableness",
+    ],
+    "names": {
+      "agreeableness": "宜人性",
+      "conscientiousness": "尽责性",
+      "extraversion": "外向性",
+      "neuroticism": "神经质",
+      "openness": "开放性",
+    },
+    "title": "五维画像 · 人群百分位",
+    "type": "radar",
+    "values": {
+      "agreeableness": 1,
+      "conscientiousness": 14,
+      "extraversion": 29,
+      "neuroticism": 47,
+      "openness": 9,
+    },
+  },
+  {
+    "content": "· 你的参照组：女性 · 21–40 岁（按你填写的性别与年龄段自动匹配）。
+· 百分位参照 Johnson 的 IPIP-NEO-120 常模，建立在英文作答样本上；本测中文题目为本项目翻译，跨语言等值性未经正式验证，应视为近似参照。
+· 百分位是估计值，通常有约 ±5 的上下浮动——看大致高低与趋势即可，不必咬住某一个具体数字。
+· 百分位表示「在该参照组中的相对位置」，不是能力高低，也不是诊断结论；五个维度彼此独立、没有优劣，分数会随状态与阶段自然波动。",
+    "title": "如何理解你的百分位",
+    "type": "text",
+  },
+  {
+    "code": "neuroticism",
+    "facets": [
+      {
+        "code": "neuroticism.anxiety",
+        "desc": "容易紧张、担忧的程度 · 在你身上面对不确定也比较放得下",
+        "level": "low",
+        "name": "焦虑",
+        "pct": 40,
+        "t": 47.1,
+      },
+      {
+        "code": "neuroticism.anger",
+        "desc": "受挫时被激怒的倾向 · 在你身上被冒犯时火气上来得快",
+        "level": "high",
+        "name": "愤怒",
+        "pct": 61,
+        "t": 53.1,
+      },
+      {
+        "code": "neuroticism.depression",
+        "desc": "情绪低落、沮丧的倾向 · 在你身上低落时容易陷进去、提不起劲",
+        "level": "high",
+        "name": "抑郁",
+        "pct": 61,
+        "t": 53,
+      },
+      {
+        "code": "neuroticism.self_consciousness",
+        "desc": "在他人面前的敏感与拘谨 · 在你身上被注视也不太怯场",
+        "level": "low",
+        "name": "自我意识",
+        "pct": 22,
+        "t": 41.6,
+      },
+      {
+        "code": "neuroticism.immoderation",
+        "desc": "面对诱惑时的自控与克制 · 在你身上对诱惑有较强的自控",
+        "level": "low",
+        "name": "放纵",
+        "pct": 43,
+        "t": 48,
+      },
+      {
+        "code": "neuroticism.vulnerability",
+        "desc": "压力下的招架与慌乱程度 · 在你身上压力一大就容易慌、乱阵脚",
+        "level": "high",
+        "name": "脆弱",
+        "pct": 63,
+        "t": 53.6,
+      },
+    ],
+    "level": "average",
+    "name": "神经质",
+    "pct": 47,
+    "summary": "你多数时候情绪平稳，压力较大时会有波动，属于常见范围。",
+    "t": 49.3,
+    "title": "神经质 · 47%",
+    "type": "domain_facets",
+  },
+  {
+    "code": "extraversion",
+    "facets": [
+      {
+        "code": "extraversion.friendliness",
+        "desc": "主动亲近他人、表达友好 · 在你身上偏被动、熟了才热络",
+        "level": "low",
+        "name": "热情",
+        "pct": 31,
+        "t": 44.4,
+      },
+      {
+        "code": "extraversion.gregariousness",
+        "desc": "对热闹与群体社交的偏好",
+        "level": "average",
+        "name": "乐群",
+        "pct": 51,
+        "t": 50.2,
+      },
+      {
+        "code": "extraversion.assertiveness",
+        "desc": "主导、发声与影响他人的倾向 · 在你身上更愿意跟随、少抢话",
+        "level": "low",
+        "name": "果断",
+        "pct": 13,
+        "t": 38.2,
+      },
+      {
+        "code": "extraversion.activity_level",
+        "desc": "生活节奏与忙碌程度 · 在你身上停不下来、日程排得满",
+        "level": "high",
+        "name": "活跃",
+        "pct": 63,
+        "t": 53.8,
+      },
+      {
+        "code": "extraversion.excitement_seeking",
+        "desc": "对刺激与新鲜体验的追求 · 在你身上偏好平稳、不爱冒险",
+        "level": "low",
+        "name": "寻求刺激",
+        "pct": 42,
+        "t": 47.6,
+      },
+      {
+        "code": "extraversion.cheerfulness",
+        "desc": "快乐、乐观的情绪基调 · 在你身上偏冷静克制、情绪不外露",
+        "level": "low",
+        "name": "快乐倾向",
+        "pct": 20,
+        "t": 41.1,
+      },
+    ],
+    "level": "low",
+    "name": "外向性",
+    "pct": 29,
+    "summary": "你安静内敛、享受独处，深度交流比热闹更让你舒服。",
+    "t": 44,
+    "title": "外向性 · 29%",
+    "type": "domain_facets",
+  },
+  {
+    "code": "openness",
+    "facets": [
+      {
+        "code": "openness.imagination",
+        "desc": "想象力与幻想的活跃度 · 在你身上更关注眼前实事、不爱天马行空",
+        "level": "low",
+        "name": "想象",
+        "pct": 3,
+        "t": 33.1,
+      },
+      {
+        "code": "openness.artistic_interests",
+        "desc": "对艺术与美的敏感与兴趣 · 在你身上对艺术审美兴趣一般",
+        "level": "low",
+        "name": "审美",
+        "pct": 6,
+        "t": 34.9,
+      },
+      {
+        "code": "openness.emotionality",
+        "desc": "对自身情绪的觉察与体验强度 · 在你身上不太留意内心的细微情绪",
+        "level": "low",
+        "name": "情感丰富",
+        "pct": 4,
+        "t": 33.6,
+      },
+      {
+        "code": "openness.adventurousness",
+        "desc": "尝试新事物、拥抱变化的意愿 · 在你身上偏爱熟悉、按老办法更安心",
+        "level": "low",
+        "name": "冒险",
+        "pct": 22,
+        "t": 41.7,
+      },
+      {
+        "code": "openness.intellect",
+        "desc": "对抽象、思辨议题的兴趣 · 在你身上更喜欢具体、实用的话题",
+        "level": "low",
+        "name": "求知",
+        "pct": 37,
+        "t": 46.3,
+      },
+      {
+        "code": "openness.liberalism",
+        "desc": "对传统与权威的质疑、求变倾向 · 在你身上爱质疑传统与权威、求新求变",
+        "level": "high",
+        "name": "自由主义",
+        "pct": 79,
+        "t": 58.5,
+      },
+    ],
+    "level": "low",
+    "name": "开放性",
+    "pct": 9,
+    "summary": "你偏好熟悉、具体与可验证的事物，脚踏实地、少受空想干扰。",
+    "t": 36.6,
+    "title": "开放性 · 9%",
+    "type": "domain_facets",
+  },
+  {
+    "code": "agreeableness",
+    "facets": [
+      {
+        "code": "agreeableness.trust",
+        "desc": "相信他人善意的程度",
+        "level": "average",
+        "name": "信任",
+        "pct": 49,
+        "t": 49.6,
+      },
+      {
+        "code": "agreeableness.morality",
+        "desc": "坦诚、不投机取巧的倾向 · 在你身上必要时会讲策略、留一手",
+        "level": "low",
+        "name": "坦诚",
+        "pct": 1,
+        "t": -1.1,
+      },
+      {
+        "code": "agreeableness.altruism",
+        "desc": "乐于助人、关心他人 · 在你身上先顾好自己再谈帮别人",
+        "level": "low",
+        "name": "利他",
+        "pct": 6,
+        "t": 34.9,
+      },
+      {
+        "code": "agreeableness.cooperation",
+        "desc": "避免冲突、愿意迁就的倾向 · 在你身上有分歧会直接摊开、不怕碰",
+        "level": "low",
+        "name": "顺从",
+        "pct": 1,
+        "t": 28.4,
+      },
+      {
+        "code": "agreeableness.modesty",
+        "desc": "谦逊、不张扬的程度 · 在你身上对自己的能力大方展示",
+        "level": "low",
+        "name": "谦逊",
+        "pct": 40,
+        "t": 47.3,
+      },
+      {
+        "code": "agreeableness.sympathy",
+        "desc": "对弱者与他人处境的共情 · 在你身上看问题偏理性、不易被情绪带走",
+        "level": "low",
+        "name": "共情",
+        "pct": 5,
+        "t": 34.3,
+      },
+    ],
+    "level": "low",
+    "name": "宜人性",
+    "pct": 1,
+    "summary": "你直率、独立、以事论事，不太会刻意迎合他人。",
+    "t": 22.9,
+    "title": "宜人性 · 1%",
+    "type": "domain_facets",
+  },
+  {
+    "code": "conscientiousness",
+    "facets": [
+      {
+        "code": "conscientiousness.self_efficacy",
+        "desc": "对自己胜任事情的信心 · 在你身上相信自己能把事情搞定",
+        "level": "high",
+        "name": "胜任感",
+        "pct": 65,
+        "t": 54.2,
+      },
+      {
+        "code": "conscientiousness.orderliness",
+        "desc": "条理、整洁与规划性 · 在你身上不拘小节、环境偏随性",
+        "level": "low",
+        "name": "条理",
+        "pct": 16,
+        "t": 39.6,
+      },
+      {
+        "code": "conscientiousness.dutifulness",
+        "desc": "尽职、守信、按规矩办事 · 在你身上对规则不那么较真、灵活变通",
+        "level": "low",
+        "name": "尽职",
+        "pct": 19,
+        "t": 40.7,
+      },
+      {
+        "code": "conscientiousness.achievement_striving",
+        "desc": "进取心与对成就的追求 · 在你身上够用就好、不爱硬卷",
+        "level": "low",
+        "name": "成就追求",
+        "pct": 3,
+        "t": 33.2,
+      },
+      {
+        "code": "conscientiousness.self_discipline",
+        "desc": "克服拖延、坚持到底的能力 · 在你身上容易分心、需要外部推力",
+        "level": "low",
+        "name": "自律",
+        "pct": 14,
+        "t": 39,
+      },
+      {
+        "code": "conscientiousness.cautiousness",
+        "desc": "三思而后行的审慎程度 · 在你身上想到就做、决定偏快",
+        "level": "low",
+        "name": "审慎",
+        "pct": 42,
+        "t": 47.8,
+      },
+    ],
+    "level": "low",
+    "name": "尽责性",
+    "pct": 14,
+    "summary": "你灵活随性、不爱被流程束缚，记得给关键节点留出缓冲。",
+    "t": 38.8,
+    "title": "尽责性 · 14%",
+    "type": "domain_facets",
+  },
+  {
+    "content": "本测试仅供自我探索与娱乐参考，不构成医疗、心理诊断建议。如需专业心理帮助，请拨打全国心理援助热线 12356。",
+    "title": "温馨提示",
+    "type": "text",
+  },
+]
+`;
+
+exports[`big5_120：两级报告（常模 + 降级） 降级分支（无人口学）：提示补充年龄，不出现常模百分位口径 1`] = `
+[
+  {
+    "label": "均衡型多面手",
+    "subtitle": "你的「神经质」相对突出、「尽责性」相对靠后（本测内相对位置）",
+    "type": "hero",
+  },
+  {
+    "text": "我没有偏科，各方面都想要一点。",
+    "type": "tagline",
+  },
+  {
+    "items": [
+      {
+        "desc": "多数时候平稳，压力大时会有波动",
+        "head": "神经质 · 略占上风",
+        "kind": "peak",
+        "label": "最鲜明",
+      },
+      {
+        "desc": "能社交也能独处，全看心情",
+        "head": "外向性",
+        "kind": "gift",
+        "label": "签名天赋",
+      },
+      {
+        "desc": "多数时候平稳，压力大时会有波动",
+        "head": "留意「神经质」",
+        "kind": "growth",
+        "label": "成长边界",
+      },
+    ],
+    "title": "核心速览",
+    "type": "insights",
+  },
+  {
+    "content": "标签只是入口，真正的你藏在细节里。综合你的作答，有几处"反差"想说给你听：
+· 你的情绪雷达比别人灵敏，能接住最细微的信号，也更容易被它们淹没。
+· 你把"靠谱"活成了本能，代价是很难对自己说一句"这样就够了"。
+· 你外表看起来云淡风轻，内心却住着一个对自己要求极高的完美主义者——很多纠结，你从不轻易说出口。
+——怎么样，是不是有那么一两句，像被说中了？😏",
+    "title": "深层侧写 · 冷读时刻",
+    "type": "text",
+  },
+  {
+    "dimensions": [
+      "neuroticism",
+      "extraversion",
+      "openness",
+      "agreeableness",
+      "conscientiousness",
+    ],
+    "names": {
+      "agreeableness": "宜人性",
+      "conscientiousness": "尽责性",
+      "extraversion": "外向性",
+      "neuroticism": "神经质",
+      "openness": "开放性",
+    },
+    "title": "五维画像 · 本测内相对位置",
+    "type": "radar",
+    "values": {
+      "agreeableness": 60,
+      "conscientiousness": 60,
+      "extraversion": 60,
+      "neuroticism": 60,
+      "openness": 60,
+    },
+  },
+  {
+    "content": "· 由于未提供性别与年龄，本结果按量表内相对位置分档，不是人群百分位。
+· 补充年龄与性别后重新测试，即可查看基于常模的人群百分位与 T 分。
+· 各维度彼此独立，没有高低优劣之分；分数会随状态与阶段自然波动。",
+    "title": "如何理解你的分数",
+    "type": "text",
+  },
+  {
+    "code": "neuroticism",
+    "facets": [
+      {
+        "code": "neuroticism.anxiety",
+        "desc": "容易紧张、担忧的程度",
+        "level": "average",
+        "name": "焦虑",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "neuroticism.anger",
+        "desc": "受挫时被激怒的倾向",
+        "level": "average",
+        "name": "愤怒",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "neuroticism.depression",
+        "desc": "情绪低落、沮丧的倾向",
+        "level": "average",
+        "name": "抑郁",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "neuroticism.self_consciousness",
+        "desc": "在他人面前的敏感与拘谨",
+        "level": "average",
+        "name": "自我意识",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "neuroticism.immoderation",
+        "desc": "面对诱惑时的自控与克制",
+        "level": "average",
+        "name": "放纵",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "neuroticism.vulnerability",
+        "desc": "压力下的招架与慌乱程度",
+        "level": "average",
+        "name": "脆弱",
+        "pct": 50,
+        "t": 0,
+      },
+    ],
+    "level": "high",
+    "name": "神经质",
+    "pct": 60,
+    "summary": "你的情绪信号较为强烈、起伏明显，对压力与负面事件更敏感——给情绪留出口会很有帮助。",
+    "t": 0,
+    "title": "神经质 · 60",
+    "type": "domain_facets",
+  },
+  {
+    "code": "extraversion",
+    "facets": [
+      {
+        "code": "extraversion.friendliness",
+        "desc": "主动亲近他人、表达友好",
+        "level": "average",
+        "name": "热情",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "extraversion.gregariousness",
+        "desc": "对热闹与群体社交的偏好",
+        "level": "average",
+        "name": "乐群",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "extraversion.assertiveness",
+        "desc": "主导、发声与影响他人的倾向",
+        "level": "average",
+        "name": "果断",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "extraversion.activity_level",
+        "desc": "生活节奏与忙碌程度",
+        "level": "average",
+        "name": "活跃",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "extraversion.excitement_seeking",
+        "desc": "对刺激与新鲜体验的追求",
+        "level": "average",
+        "name": "寻求刺激",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "extraversion.cheerfulness",
+        "desc": "快乐、乐观的情绪基调",
+        "level": "average",
+        "name": "快乐倾向",
+        "pct": 50,
+        "t": 0,
+      },
+    ],
+    "level": "high",
+    "name": "外向性",
+    "pct": 60,
+    "summary": "你热情、精力充沛，社交与人群是你的能量来源。",
+    "t": 0,
+    "title": "外向性 · 60",
+    "type": "domain_facets",
+  },
+  {
+    "code": "openness",
+    "facets": [
+      {
+        "code": "openness.imagination",
+        "desc": "想象力与幻想的活跃度",
+        "level": "average",
+        "name": "想象",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "openness.artistic_interests",
+        "desc": "对艺术与美的敏感与兴趣",
+        "level": "average",
+        "name": "审美",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "openness.emotionality",
+        "desc": "对自身情绪的觉察与体验强度",
+        "level": "average",
+        "name": "情感丰富",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "openness.adventurousness",
+        "desc": "尝试新事物、拥抱变化的意愿",
+        "level": "average",
+        "name": "冒险",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "openness.intellect",
+        "desc": "对抽象、思辨议题的兴趣",
+        "level": "average",
+        "name": "求知",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "openness.liberalism",
+        "desc": "对传统与权威的质疑、求变倾向",
+        "level": "average",
+        "name": "自由主义",
+        "pct": 50,
+        "t": 0,
+      },
+    ],
+    "level": "high",
+    "name": "开放性",
+    "pct": 60,
+    "summary": "你对新观念、审美与想象高度开放，乐于打破常规、探索可能性。",
+    "t": 0,
+    "title": "开放性 · 60",
+    "type": "domain_facets",
+  },
+  {
+    "code": "agreeableness",
+    "facets": [
+      {
+        "code": "agreeableness.trust",
+        "desc": "相信他人善意的程度",
+        "level": "average",
+        "name": "信任",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "agreeableness.morality",
+        "desc": "坦诚、不投机取巧的倾向",
+        "level": "average",
+        "name": "坦诚",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "agreeableness.altruism",
+        "desc": "乐于助人、关心他人",
+        "level": "average",
+        "name": "利他",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "agreeableness.cooperation",
+        "desc": "避免冲突、愿意迁就的倾向",
+        "level": "average",
+        "name": "顺从",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "agreeableness.modesty",
+        "desc": "谦逊、不张扬的程度",
+        "level": "average",
+        "name": "谦逊",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "agreeableness.sympathy",
+        "desc": "对弱者与他人处境的共情",
+        "level": "average",
+        "name": "共情",
+        "pct": 50,
+        "t": 0,
+      },
+    ],
+    "level": "high",
+    "name": "宜人性",
+    "pct": 60,
+    "summary": "你信任、体贴、乐于合作，容易赢得他人信赖。",
+    "t": 0,
+    "title": "宜人性 · 60",
+    "type": "domain_facets",
+  },
+  {
+    "code": "conscientiousness",
+    "facets": [
+      {
+        "code": "conscientiousness.self_efficacy",
+        "desc": "对自己胜任事情的信心",
+        "level": "average",
+        "name": "胜任感",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "conscientiousness.orderliness",
+        "desc": "条理、整洁与规划性",
+        "level": "average",
+        "name": "条理",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "conscientiousness.dutifulness",
+        "desc": "尽职、守信、按规矩办事",
+        "level": "average",
+        "name": "尽职",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "conscientiousness.achievement_striving",
+        "desc": "进取心与对成就的追求",
+        "level": "average",
+        "name": "成就追求",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "conscientiousness.self_discipline",
+        "desc": "克服拖延、坚持到底的能力",
+        "level": "average",
+        "name": "自律",
+        "pct": 50,
+        "t": 0,
+      },
+      {
+        "code": "conscientiousness.cautiousness",
+        "desc": "三思而后行的审慎程度",
+        "level": "average",
+        "name": "审慎",
+        "pct": 50,
+        "t": 0,
+      },
+    ],
+    "level": "high",
+    "name": "尽责性",
+    "pct": 60,
+    "summary": "你自律、有条理、目标感强，是能把事情落地的人。",
+    "t": 0,
+    "title": "尽责性 · 60",
+    "type": "domain_facets",
+  },
+  {
+    "content": "本测试仅供自我探索与娱乐参考，不构成医疗、心理诊断建议。如需专业心理帮助，请拨打全国心理援助热线 12356。",
+    "title": "温馨提示",
+    "type": "text",
+  },
+]
+`;
+
+exports[`buildFreeReport 报告结构快照 big5：无类型 + 优势短板 + 场景卡 + 可信度声明 1`] = `
+[
+  {
+    "label": "温柔探索家",
+    "subtitle": "脑洞大、爱尝鲜，点子一个接一个——这就是此刻的你",
+    "type": "hero",
+  },
+  {
+    "text": "「你不是某一种人，而是五种维度交织出的、独一无二的你。」",
+    "type": "quote",
+  },
+  {
+    "content": "大五人格（OCEAN）是当代心理学最受认可的人格模型之一。它不急着给你贴一个标签，而是用开放性、尽责性、外向性、宜人性、神经质五个维度，描绘出你独特的配比——每个人都是这五种色彩独一无二的组合。",
+    "title": "认识你自己",
+    "type": "text",
+  },
+  {
+    "text": "新鲜事物面前，我永远第一个举手。",
+    "type": "tagline",
+  },
+  {
+    "items": [
+      "高开放",
+      "高宜人",
+      "偏外向",
+    ],
+    "title": "你的关键词",
+    "type": "chips",
+  },
+  {
+    "items": [
+      {
+        "desc": "脑洞大、爱尝鲜，点子一个接一个",
+        "head": "开放性 · 尤为突出",
+        "kind": "peak",
+        "label": "最鲜明",
+      },
+      {
+        "desc": "共情力强、好相处，容易被信任",
+        "head": "宜人性",
+        "kind": "gift",
+        "label": "签名天赋",
+      },
+      {
+        "desc": "主动约一次小范围见面，社交像肌肉，练练就顺了。",
+        "head": "留意「外向性」",
+        "kind": "growth",
+        "label": "成长边界",
+      },
+    ],
+    "title": "核心速览",
+    "type": "insights",
+  },
+  {
+    "content": "标签只是入口，真正的你藏在细节里。综合你的作答，有几处"反差"想说给你听：
+· 你脑子里总有下一个念头在冒泡，"安分守己"对你才是最难的修行。
+· 你不是高冷，只是把有限的社交额度，留给了真正重要的人。
+· 你外表看起来云淡风轻，内心却住着一个对自己要求极高的完美主义者——很多纠结，你从不轻易说出口。
+——怎么样，是不是有那么一两句，像被说中了？😏",
+    "title": "深层侧写 · 冷读时刻",
+    "type": "text",
+  },
+  {
+    "content": "你在「开放性」上尤为突出（80/100）：脑洞大、爱尝鲜，点子一个接一个。这也是为什么你会呈现出这样的风格——它更多是你在日常选择里一点点累积出来的样子，而不是一个标签。",
+    "title": "为什么是你",
+    "type": "text",
+  },
+  {
+    "dimensions": [
+      "openness",
+      "agreeableness",
+      "conscientiousness",
+      "neuroticism",
+      "extraversion",
+    ],
+    "names": {
+      "agreeableness": "宜人性",
+      "conscientiousness": "尽责性",
+      "extraversion": "外向性",
+      "neuroticism": "神经质",
+      "openness": "开放性",
+    },
+    "title": "维度画像",
+    "type": "radar",
+    "values": {
+      "agreeableness": 70,
+      "conscientiousness": 60,
+      "extraversion": 30,
+      "neuroticism": 40,
+      "openness": 80,
+    },
+  },
+  {
+    "content": "· 开放性（80） [偏高]：脑洞大、爱尝鲜，点子一个接一个
+· 宜人性（70） [偏高]：共情力强、好相处，容易被信任
+· 尽责性（60） [中等]：大事上心、小事随缘
+· 神经质（40） [中等]：多数时候平稳，压力大时会有波动
+· 外向性（30） [偏低]：慢热安静，独处才是你的充电方式",
+    "title": "维度逐条解读 · 分档为本测评内相对位置（非人群百分位）",
+    "type": "text",
+  },
+  {
+    "left": {
+      "items": [
+        {
+          "desc": "点子多、爱尝鲜，总能带来新视角。",
+          "name": "开放创新",
+        },
+        {
+          "desc": "善于体察他人，容易获得信任。",
+          "name": "共情暖心",
+        },
+        {
+          "desc": "说到做到，把事情安排得井井有条。",
+          "name": "自律靠谱",
+        },
+      ],
+      "title": "你的天赋",
+    },
+    "right": {
+      "items": [
+        {
+          "desc": "社交耗电，需要独处回血。",
+          "name": "慢热内敛",
+        },
+      ],
+      "title": "成长的边界",
+    },
+    "type": "versus",
+  },
+  {
+    "content": "你的高分维度集中在 开放性、宜人性。适合需要创意与探索的方向，记得也把点子落地。",
+    "title": "倾向解读",
+    "type": "text",
+  },
+  {
+    "content": "你能张弛有度，大事上心、小事随缘；又乐于尝新，适合需要创意与探索的事——别忘了把点子落地。",
+    "title": "工作方式",
+    "type": "text",
+  },
+  {
+    "content": "你慢热、更享受小圈子与独处，深度胜过热闹；待人温暖体贴、容易被信任，但也要学会为自己发声。",
+    "title": "人际相处",
+    "type": "text",
+  },
+  {
+    "content": "你多数时候情绪平稳，偶有波动很正常，留意及时自我觉察。",
+    "title": "压力与情绪",
+    "type": "text",
+  },
+  {
+    "content": "你相对可以留心的是「外向性」：主动约一次小范围见面，社交像肌肉，练练就顺了。",
+    "title": "成长提醒",
+    "type": "text",
+  },
+  {
+    "content": "本结果为原始得分而非人群百分位；开放性、尽责性、外向性、宜人性、神经质五个维度彼此独立。其中神经质得分越低，通常意味着情绪越稳定；其余四个维度没有高低优劣之分。测评结果会随状态与阶段自然波动。",
+    "title": "关于这份结果",
+    "type": "text",
+  },
+  {
+    "content": "· 分数反映的是你在本量表内的相对位置，而非人群百分位，也不是诊断结论。
+· 各维度彼此独立、无高低优劣之分，请勿简单地对号入座或相互比较。
+· 结果会随状态、阶段与作答情境自然波动，换个时间再测得到不同分数很正常。
+· 自评量表适合用作自我探索与初步筛查的参照，不能替代专业评估与面诊。",
+    "title": "如何理解你的分数",
+    "type": "text",
+  },
+  {
+    "content": "大五人格（Big Five / 五因素模型，OCEAN）是当代人格心理学最具实证支持的框架之一（Costa & McCrae 等），用开放性、尽责性、外向性、宜人性、神经质五个维度刻画人格。本测为简版自评，维度含义参照该模型，但题量有限、未做标准化常模，结果宜作自我了解的参考而非精确测量。",
+    "title": "理论依据 📖",
+    "type": "text",
+  },
+  {
+    "content": "本测试仅供自我探索与娱乐参考，不构成医疗、心理诊断建议。如需专业心理帮助，请拨打全国心理援助热线 12356。",
+    "title": "温馨提示",
+    "type": "text",
+  },
+]
+`;
+
+exports[`buildFreeReport 报告结构快照 color_persona：generic + 人格罗盘 compass 1`] = `
+[
+  {
+    "label": "红色 · 活力表现者",
+    "subtitle": "你热情开朗",
+    "type": "hero",
+  },
+  {
+    "text": "「人生是用来体验的，不是用来将就的。」",
+    "type": "quote",
+  },
+  {
+    "content": "你是天生的气氛发动机——红色性格热情外向、感染力十足，走到哪里都能点亮全场。你活在当下，情绪外放，把日子过得热气腾腾。",
+    "title": "认识你自己",
+    "type": "text",
+  },
+  {
+    "text": "人生是用来体验的，不是用来将就的。",
+    "type": "tagline",
+  },
+  {
+    "items": [
+      "高红色",
+      "黄色",
+      "偏绿色",
+    ],
+    "title": "你的关键词",
+    "type": "chips",
+  },
+  {
+    "items": [
+      {
+        "desc": "热情外向",
+        "head": "红色 · 活力表现者",
+        "kind": "peak",
+        "label": "最鲜明",
+      },
+      {
+        "desc": "天生带动气氛，是团队的活力来源。",
+        "head": "感染力强",
+        "kind": "gift",
+        "label": "签名天赋",
+      },
+      {
+        "desc": "热情来得快去得也快，收尾常需人补位。",
+        "head": "虎头蛇尾",
+        "kind": "growth",
+        "label": "成长边界",
+      },
+    ],
+    "title": "核心速览",
+    "type": "insights",
+  },
+  {
+    "content": "别人认识的是「红色 · 活力表现者」，但一份测试装不下完整的你。综合你的作答，有几处"反差"想说给你听：
+· 你看似合群，但真正让你回血的是独处——热闹是你的技能，安静才是你的电源。
+· 你比外表看起来更有主见，只是把"不争"过成了一种体面。
+· 你不缺机会，缺的只是一个让你愿意"认真一次"的理由。
+——怎么样，是不是有那么一两句，像被说中了？😏",
+    "title": "深层侧写 · 冷读时刻",
+    "type": "text",
+  },
+  {
+    "content": "你在「红色」上尤为突出（70/100）：热情表现、社交活力。这也是为什么你会被归为「红色 · 活力表现者」——它更多是你在日常选择里一点点累积出来的样子，而不是一个标签。",
+    "title": "为什么是你",
+    "type": "text",
+  },
+  {
+    "labels": {
+      "bottom": "沉稳",
+      "left": "人本",
+      "right": "任务",
+      "top": "外放",
+    },
+    "quadrant": "热情表现区",
+    "title": "性格色彩罗盘",
+    "type": "compass",
+    "x": -0.05,
+    "y": 0.35,
+  },
+  {
+    "items": [
+      {
+        "label": "红色",
+        "value": 70,
+      },
+      {
+        "label": "黄色",
+        "value": 50,
+      },
+      {
+        "label": "蓝色",
+        "value": 30,
+      },
+      {
+        "label": "绿色",
+        "value": 20,
+      },
+    ],
+    "title": "维度画像",
+    "type": "bar",
+  },
+  {
+    "content": "· 红色（70） [偏高]：热情表现、社交活力
+· 黄色（50） [中等]：目标掌控、果断驱动
+· 蓝色（30） [偏低]：严谨分析、追求完美
+· 绿色（20） [偏低]：温和稳定、与人为善",
+    "title": "维度逐条解读 · 分档为本测评内相对位置（非人群百分位）",
+    "type": "text",
+  },
+  {
+    "content": "· 热情外向
+· 感染力强
+· 乐观即兴",
+    "title": "性格特征",
+    "type": "text",
+  },
+  {
+    "left": {
+      "items": [
+        {
+          "desc": "天生带动气氛，是团队的活力来源。",
+          "name": "感染力强",
+        },
+        {
+          "desc": "总能发现亮点，把压力化成动力。",
+          "name": "乐观积极",
+        },
+        {
+          "desc": "沟通生动，容易赢得好感与信任。",
+          "name": "善于表达",
+        },
+      ],
+      "title": "你的天赋",
+    },
+    "right": {
+      "items": [
+        {
+          "desc": "热情来得快去得也快，收尾常需人补位。",
+          "name": "虎头蛇尾",
+        },
+        {
+          "desc": "重感觉轻细节，容易漏掉关键信息。",
+          "name": "不够细致",
+        },
+        {
+          "desc": "喜怒形于色，偶尔冲动。",
+          "name": "情绪外放",
+        },
+      ],
+      "title": "成长的边界",
+    },
+    "type": "versus",
+  },
+  {
+    "items": [
+      "市场营销",
+      "公关活动",
+      "销售",
+      "主持/传媒",
+      "培训师",
+    ],
+    "title": "适配方向",
+    "type": "chips",
+  },
+  {
+    "content": "你热烈直接，给关系带来欢乐与新鲜感。记得也留意对方的节奏，别只顾着自己的热情。",
+    "title": "关系倾向",
+    "type": "text",
+  },
+  {
+    "items": [
+      {
+        "name": "绿色",
+        "type": "green",
+      },
+      {
+        "name": "蓝色",
+        "type": "blue",
+      },
+    ],
+    "title": "谁和你最配",
+    "type": "matches",
+  },
+  {
+    "content": "· 分数反映的是你在本量表内的相对位置，而非人群百分位，也不是诊断结论。
+· 各维度彼此独立、无高低优劣之分，请勿简单地对号入座或相互比较。
+· 结果会随状态、阶段与作答情境自然波动，换个时间再测得到不同分数很正常。
+· 自评量表适合用作自我探索与初步筛查的参照，不能替代专业评估与面诊。",
+    "title": "如何理解你的分数",
+    "type": "text",
+  },
+  {
+    "content": "本测评遵循心理测量学的自评思路：把你的作答按维度汇总，再置于本量表的相对刻度上呈现。它反映的是你在本量表内的相对位置，而非人群百分位或临床诊断；结果也会随状态与情境自然波动，宜作自我了解的参考。",
+    "title": "理论依据 📖",
+    "type": "text",
+  },
+  {
+    "content": "本测试仅供自我探索与娱乐参考，不构成医疗、心理诊断建议。如需专业心理帮助，请拨打全国心理援助热线 12356。",
+    "title": "温馨提示",
+    "type": "text",
+  },
+]
+`;
+
+exports[`buildFreeReport 报告结构快照 mbti16：雷达 + 四维天平 + 认知功能栈 + 富内容 1`] = `
+[
+  {
+    "label": "指挥官型",
+    "subtitle": "天生的领导者，果断有力",
+    "type": "hero",
+  },
+  {
+    "text": "「路是走出来的，而我习惯走在最前面。」",
+    "type": "quote",
+  },
+  {
+    "content": "果断、笃定、天生站在队伍最前——ENTJ（指挥官）把"把事做成"当作使命。他们看得见终点，也乐于扛起带领众人抵达终点的责任。",
+    "title": "认识你自己",
+    "type": "text",
+  },
+  {
+    "text": "计划我来定，你只需要跟上节奏。",
+    "type": "tagline",
+  },
+  {
+    "items": [
+      "高外向",
+      "高直觉",
+      "偏内向",
+    ],
+    "title": "你的关键词",
+    "type": "chips",
+  },
+  {
+    "items": [
+      {
+        "desc": "天生领导",
+        "head": "指挥官型",
+        "kind": "peak",
+        "label": "最鲜明",
+      },
+      {
+        "desc": "天然能凝聚与调动他人，让一群人朝同一个目标高效前进。",
+        "head": "领导力强",
+        "kind": "gift",
+        "label": "签名天赋",
+      },
+      {
+        "desc": "推进节奏快、要求高，有时会让身边人感到压迫。",
+        "head": "过于强势",
+        "kind": "growth",
+        "label": "成长边界",
+      },
+    ],
+    "title": "核心速览",
+    "type": "insights",
+  },
+  {
+    "content": "别人认识的是「指挥官型」，但一份测试装不下完整的你。综合你的作答，有几处"反差"想说给你听：
+· 独处能让你安静，人群才让你发光——你需要观众，哪怕嘴上不承认。
+· 你嘴上说"随便都行"，心里其实早有答案，只是不想在小事上和人起冲突。
+· 你害怕让别人失望，于是常常先委屈了自己——这份懂事，很少有人真正心疼过。
+——怎么样，是不是有那么一两句，像被说中了？😏",
+    "title": "深层侧写 · 冷读时刻",
+    "type": "text",
+  },
+  {
+    "content": "你在「外向」上尤为突出（80/100）：在互动与人群里回血，表达欲强。这也是为什么你会被归为「指挥官型」——它更多是你在日常选择里一点点累积出来的样子，而不是一个标签。",
+    "title": "为什么是你",
+    "type": "text",
+  },
+  {
+    "dimensions": [
+      "E",
+      "I",
+      "S",
+      "N",
+      "T",
+      "F",
+      "J",
+      "P",
+    ],
+    "names": undefined,
+    "title": "性格维度画像",
+    "type": "radar",
+    "values": {
+      "E": 80,
+      "F": 30,
+      "I": 20,
+      "J": 65,
+      "N": 75,
+      "P": 35,
+      "S": 25,
+      "T": 70,
+    },
+  },
+  {
+    "items": [
+      {
+        "dominantSide": "left",
+        "leftCode": "E",
+        "leftName": "外向",
+        "leftPct": 80,
+        "note": "你的「外向」比 74% 的人更明显 · 娱乐参考",
+        "rightCode": "I",
+        "rightName": "内向",
+        "rightPct": 20,
+      },
+      {
+        "dominantSide": "right",
+        "leftCode": "S",
+        "leftName": "实感",
+        "leftPct": 25,
+        "note": "你的「直觉」比 68% 的人更明显 · 娱乐参考",
+        "rightCode": "N",
+        "rightName": "直觉",
+        "rightPct": 75,
+      },
+      {
+        "dominantSide": "left",
+        "leftCode": "T",
+        "leftName": "思考",
+        "leftPct": 70,
+        "note": "你的「思考」比 59% 的人更明显 · 娱乐参考",
+        "rightCode": "F",
+        "rightName": "情感",
+        "rightPct": 30,
+      },
+      {
+        "dominantSide": "left",
+        "leftCode": "J",
+        "leftName": "判断",
+        "leftPct": 65,
+        "note": "你的「判断」比 89% 的人更明显 · 娱乐参考",
+        "rightCode": "P",
+        "rightName": "感知",
+        "rightPct": 35,
+      },
+    ],
+    "title": "四维天平 · 你的倾向",
+    "type": "dichotomy",
+  },
+  {
+    "items": [
+      {
+        "code": "Te",
+        "desc": "目标导向、讲效率，善于组织资源把事做成",
+        "level": "主导功能",
+        "name": "外倾思考",
+      },
+      {
+        "code": "Ni",
+        "desc": "擅长洞察本质与长远趋势，靠直觉预判方向",
+        "level": "辅助功能",
+        "name": "内倾直觉",
+      },
+      {
+        "code": "Se",
+        "desc": "活在当下、感官敏锐，行动力强、临场反应快",
+        "level": "第三功能",
+        "name": "外倾感觉",
+      },
+      {
+        "code": "Fi",
+        "desc": "忠于内心价值观，真诚、重感受、不愿将就",
+        "level": "劣势功能",
+        "name": "内倾情感",
+      },
+    ],
+    "title": "认知功能栈 · 你的心智齿轮",
+    "type": "funcstack",
+  },
+  {
+    "content": "· 外向（80）：在互动与人群里回血，表达欲强
+· 直觉（75）：爱联想与可能性，先看大局
+· 思考（70）：讲逻辑与客观，就事论事
+· 判断（65）：喜欢计划与确定，说到做到
+· 感知（35）：灵活随性，享受开放与临场
+· 情感（30）：重感受与和谐，将心比心",
+    "title": "维度逐条解读",
+    "type": "text",
+  },
+  {
+    "content": "· 天生领导
+· 目标导向
+· 高效果断
+· 直言不讳",
+    "title": "性格特征",
+    "type": "text",
+  },
+  {
+    "left": {
+      "items": [
+        {
+          "desc": "天然能凝聚与调动他人，让一群人朝同一个目标高效前进。",
+          "name": "领导力强",
+        },
+        {
+          "desc": "善于统筹全局与资源，把宏大目标拆解成可执行的步骤。",
+          "name": "战略布局",
+        },
+        {
+          "desc": "面对阻力不轻易退缩，能顶住压力把决定贯彻到底。",
+          "name": "意志坚定",
+        },
+        {
+          "desc": "愿意为结果负责，也敢在关键时刻做出别人不敢做的决断。",
+          "name": "敢担责任",
+        },
+      ],
+      "title": "你的天赋",
+    },
+    "right": {
+      "items": [
+        {
+          "desc": "推进节奏快、要求高，有时会让身边人感到压迫。",
+          "name": "过于强势",
+        },
+        {
+          "desc": "对拖沓与低效难以忍受，容易急于求成。",
+          "name": "缺乏耐心",
+        },
+        {
+          "desc": "重目标胜过重感受，可能忽略团队成员的情绪需求。",
+          "name": "不易共情",
+        },
+        {
+          "desc": "希望一切尽在掌握，需要学会放手与信任他人。",
+          "name": "控制欲强",
+        },
+      ],
+      "title": "成长的边界",
+    },
+    "type": "versus",
+  },
+  {
+    "items": [
+      "企业高管",
+      "创业者",
+      "管理咨询",
+      "律师",
+      "投资人",
+      "项目总监",
+    ],
+    "title": "适配方向",
+    "type": "chips",
+  },
+  {
+    "content": "主动而目标明确，愿为关系制定"共同计划"，欣赏同样有主见的伴侣。",
+    "title": "关系里的你",
+    "type": "text",
+  },
+  {
+    "items": [
+      {
+        "name": "逻辑学家",
+        "type": "INTP",
+      },
+      {
+        "name": "调停者",
+        "type": "INFP",
+      },
+    ],
+    "title": "谁和你最配",
+    "type": "matches",
+  },
+  {
+    "content": "本测试仅供自我探索与娱乐参考，不构成医疗、心理诊断建议。如需专业心理帮助，请拨打全国心理援助热线 12356。",
+    "title": "温馨提示",
+    "type": "text",
+  },
+]
+`;
+
+exports[`buildFreeReport 报告结构快照 phq9：clinical 分支 + 得分条 + 强免责 1`] = `
+[
+  {
+    "label": "中度抑郁倾向",
+    "subtitle": "你的抑郁症状达到中度水平，可能已影响到日常状态。",
+    "type": "hero",
+  },
+  {
+    "text": "「看见情绪，是照顾自己的第一步。」",
+    "type": "quote",
+  },
+  {
+    "content": "PHQ-9（患者健康问卷）是全球广泛使用的抑郁自评筛查工具，共 9 个条目，对应最近两周的状态。它帮助你了解当下情绪，但结果不是诊断——真正的评估需要专业医生面诊。",
+    "title": "认识你自己",
+    "type": "text",
+  },
+  {
+    "items": [
+      "中度抑郁倾向",
+    ],
+    "title": "你的关键词",
+    "type": "chips",
+  },
+  {
+    "content": "别人认识的是「中度抑郁倾向」，但一份测试装不下完整的你。综合你的作答，有几处"反差"想说给你听：
+· 别人以为你想得开，其实你只是消化情绪比谁都快；夜深人静时，你比自己承认的更敏感。
+· 你能原谅几乎所有人，唯独很难原谅那个"没做到最好"的自己。
+· 你既想要稳稳的安全感，又忍不住向往未知的新鲜——这种矛盾，恰恰是你耐看的地方。
+——怎么样，是不是有那么一两句，像被说中了？😏",
+    "title": "深层侧写 · 冷读时刻",
+    "type": "text",
+  },
+  {
+    "content": "结果显示，此刻的你更接近「中度抑郁倾向」。这来自你在题目里一点点累积的选择倾向，而不是某个标准答案——换个阶段再测，结果也可能不一样。",
+    "title": "为什么是你",
+    "type": "text",
+  },
+  {
+    "content": "你的抑郁症状达到中度水平，可能已影响到日常状态。",
+    "title": "结果解读",
+    "type": "text",
+  },
+  {
+    "items": [
+      {
+        "label": "抑郁指数",
+        "value": 44,
+      },
+    ],
+    "title": "你的得分：12",
+    "type": "bar",
+  },
+  {
+    "content": "建议尽快寻求心理咨询或到精神科/心理科评估，专业支持能帮你更快好转。",
+    "title": "给你的建议",
+    "type": "text",
+  },
+  {
+    "content": "本量表为自评筛查工具，不能替代专业诊断。分数偏高不代表确诊，请以精神科/心理科医生的面诊为准。如出现持续困扰或伤害自己的念头，请立即拨打全国心理援助热线 12356，或前往就近医院。",
+    "title": "重要提示",
+    "type": "text",
+  },
+  {
+    "content": "PHQ-9（患者健康问卷抑郁量表，Kroenke 等）是国际通用的抑郁自评筛查工具，9 个条目对应抑郁的核心症状。它用于筛查与随访、评估严重程度，不能替代临床诊断；分数偏高只提示需要进一步的专业评估，请以精神科/心理科医生的面诊为准。",
+    "title": "理论依据 📖",
+    "type": "text",
+  },
+  {
+    "content": "本测试仅供自我探索与娱乐参考，不构成医疗、心理诊断建议。如需专业心理帮助，请拨打全国心理援助热线 12356。",
+    "title": "温馨提示",
+    "type": "text",
+  },
+]
+`;
+
+exports[`buildFreeReport 报告结构快照 psych_age：单维分支 1`] = `
+[
+  {
+    "label": "22岁",
+    "subtitle": "你正处于青春与成熟的交界。有热情也有迷茫，在探索中慢慢成长，是「青春进行时」",
+    "type": "hero",
+  },
+  {
+    "text": "「年龄是数字，心境才是真正的刻度。」",
+    "type": "quote",
+  },
+  {
+    "content": "心理年龄丈量的不是你活了多少年，而是你的心境、思维与处事方式此刻停留在哪个阶段。它无关好坏，只关乎你正以怎样的姿态与世界相处——也会随经历与心境自然流动。",
+    "title": "认识你自己",
+    "type": "text",
+  },
+  {
+    "items": [
+      "22岁",
+      "青春进行时",
+    ],
+    "title": "你的关键词",
+    "type": "chips",
+  },
+  {
+    "content": "别人认识的是「22岁」，但一份测试装不下完整的你。综合你的作答，有几处"反差"想说给你听：
+· 你渴望被真正看见，却又习惯把最柔软的部分收起来，只留给极少数人。
+· 你嘴上说"随便都行"，心里其实早有答案，只是不想在小事上和人起冲突。
+· 你害怕让别人失望，于是常常先委屈了自己——这份懂事，很少有人真正心疼过。
+——怎么样，是不是有那么一两句，像被说中了？😏",
+    "title": "深层侧写 · 冷读时刻",
+    "type": "text",
+  },
+  {
+    "content": "结果显示，此刻的你更接近「22岁」。这来自你在题目里一点点累积的选择倾向，而不是某个标准答案——换个阶段再测，结果也可能不一样。",
+    "title": "为什么是你",
+    "type": "text",
+  },
+  {
+    "content": "你正处于青春与成熟的交界。有热情也有迷茫，在探索中慢慢成长，是「青春进行时」
+这更像是你当下的一个状态快照，而非固定标签——随心境和阶段自然流动就好。",
+    "title": "结果解读",
+    "type": "text",
+  },
+  {
+    "content": "本测试仅供自我探索与娱乐参考，不构成医疗、心理诊断建议。如需专业心理帮助，请拨打全国心理援助热线 12356。",
+    "title": "温馨提示",
+    "type": "text",
+  },
+]
+`;

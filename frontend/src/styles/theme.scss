@@ -1,0 +1,73 @@
+// ===== 心测 · 暗夜奢感 设计令牌（仅变量 + mixin，无 CSS 输出） =====
+// 经 vite additionalData 全局注入，供所有组件 scoped 样式使用。
+
+// 背景层级（Linear 明度分层）
+$bg: #08090A;
+$surface: #0F1011;
+$surface-2: #191A1B;
+$line: rgba(255, 255, 255, 0.08);
+
+// 文字（Linear 明度阶）
+$text: #F7F8F8;
+$text-1: #F4F4F6; // 高亮白（统一各页硬编码 #F4F4F6）
+$text-2: #D0D6E0;
+$text-soft: #C7C9D1; // 柔和正文（统一各页硬编码 #C7C9D1）
+$text-3: #8A8F98;
+$text-4: #62666D;
+
+// 强调色：Linear 靛紫 + 香槟金（我们的点睛）
+$violet: #7170FF;
+$violet-2: #5E6AD2;
+$violet-lite: #8B7BF5; // 浅紫（统一各页硬编码 #8B7BF5）
+$gold: #D9B382;
+$gold-2: #C6A15B;
+
+// 圆角
+$radius: 36rpx;
+$radius-sm: 24rpx;
+$r-sm: 16rpx; // 输入/小项
+$r-md: 20rpx; // 中卡片
+$r-lg: 24rpx; // 主卡片（统一基准）
+
+// 间距节奏
+$pad-page: 32rpx; // 页面横向留白统一基准
+$gap-sec: 44rpx; // 分区间距
+
+// 字体（UI/正文 Inter，标题保留衬线）
+$font-serif: 'Playfair Display', 'Noto Serif SC', 'Songti SC', 'Source Han Serif SC', serif;
+$font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+
+// 签名级缓动（supanova motion signature）
+$ease-sig: cubic-bezier(0.16, 1, 0.3, 1);
+
+// 卡片质感语义令牌（high-end-visual-design：弥散阴影 + 发丝线，替代生硬边框/黑硬投影）
+$ring-hair: rgba(255, 255, 255, 0.09); // 发丝描边
+$shadow-card: 0 12rpx 36rpx rgba(0, 0, 0, 0.28); // 柔和弥散阴影
+$inset-hi: inset 0 1rpx 0 rgba(255, 255, 255, 0.1); // 顶部内高光
+
+// 分工缓动（animate skill 推荐曲线）
+$ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+$ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+$ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1); // == $ease-sig
+$ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+$spring-soft: cubic-bezier(0.34, 1.2, 0.64, 1); // 克制回弹，仅用于选中/成功点睛
+
+// 玻璃拟态（含降级底色）
+@mixin glass($op: 0.05) {
+  background: rgba(255, 255, 255, $op);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1rpx solid $line;
+}
+
+// 彩色辉光
+@mixin glow($color: $violet, $a: 0.35) {
+  box-shadow: 0 10rpx 40rpx rgba($color, $a);
+}
+
+// 衬线大标题
+@mixin headline {
+  font-family: $font-serif;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}

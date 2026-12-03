@@ -1,0 +1,41 @@
+# 依赖
+node_modules/
+**/node_modules/
+
+# 构建产物
+dist/
+**/dist/
+frontend/dist/
+frontend/unpackage/
+*.tsbuildinfo
+
+# 环境变量与密钥
+.env
+**/.env
+*.local
+
+# 数据库与备份
+backend/data/
+*.sqlite
+*.sqlite-*
+
+# 日志与临时文件
+*.log
+.DS_Store
+**/.DS_Store
+__MACOSX/
+
+# 参考项目（本地调研克隆，体积大不入仓库）
+.reference/
+
+# IDE
+.idea/
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# 测试覆盖率
+coverage/
+
+# 内部工作产物（SDD 过程文档）
+.comate/

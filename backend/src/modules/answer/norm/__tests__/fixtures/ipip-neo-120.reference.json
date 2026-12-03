@@ -1,0 +1,808 @@
+{
+  "source": "NeuroQuestAi/five-factor-e (MIT) · data/IPIP-NEO/120/answers.json",
+  "note": "由参考 Python 实现生成的交叉验算基准，请勿手工编辑；生成方式见 doc.md",
+  "answers": [
+    5,
+    2,
+    3,
+    2,
+    5,
+    4,
+    1,
+    3,
+    5,
+    5,
+    3,
+    2,
+    2,
+    4,
+    5,
+    2,
+    5,
+    4,
+    2,
+    5,
+    2,
+    4,
+    5,
+    2,
+    4,
+    1,
+    2,
+    5,
+    4,
+    4,
+    2,
+    3,
+    4,
+    5,
+    5,
+    4,
+    2,
+    2,
+    5,
+    5,
+    2,
+    2,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    2,
+    4,
+    3,
+    3,
+    4,
+    5,
+    2,
+    4,
+    1,
+    3,
+    1,
+    3,
+    1,
+    4,
+    4,
+    2,
+    2,
+    3,
+    5,
+    5,
+    2,
+    4,
+    4,
+    4,
+    3,
+    1,
+    2,
+    4,
+    5,
+    5,
+    3,
+    2,
+    2,
+    2,
+    5,
+    1,
+    4,
+    4,
+    2,
+    1,
+    4,
+    2,
+    2,
+    4,
+    3,
+    2,
+    1,
+    3,
+    5,
+    5,
+    1,
+    4,
+    2,
+    2,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    2,
+    4,
+    5,
+    5,
+    1,
+    4,
+    2,
+    4,
+    4
+  ],
+  "cases": [
+    {
+      "sex": "F",
+      "age": 65,
+      "domains": {
+        "O": 24.29091080263288,
+        "C": 1,
+        "E": 32.92660962191414,
+        "A": 1,
+        "N": 67.59105722337824
+      },
+      "domainLevels": {
+        "O": "low",
+        "C": "low",
+        "E": "low",
+        "A": "low",
+        "N": "high"
+      },
+      "facets": {
+        "O1": {
+          "key": "imagination",
+          "pct": 21.43945888481437,
+          "level": "low"
+        },
+        "O2": {
+          "key": "artistic_interests",
+          "pct": 4.344187760272675,
+          "level": "low"
+        },
+        "O3": {
+          "key": "emotionality",
+          "pct": 8.379530297432893,
+          "level": "low"
+        },
+        "O4": {
+          "key": "adventurousness",
+          "pct": 30.805235884673323,
+          "level": "low"
+        },
+        "O5": {
+          "key": "intellect",
+          "pct": 47.84680512022845,
+          "level": "average"
+        },
+        "O6": {
+          "key": "liberalism",
+          "pct": 84.95164346200181,
+          "level": "high"
+        },
+        "C1": {
+          "key": "self_efficacy",
+          "pct": 57.91385182600635,
+          "level": "high"
+        },
+        "C2": {
+          "key": "orderliness",
+          "pct": 2.151390653336037,
+          "level": "low"
+        },
+        "C3": {
+          "key": "dutifulness",
+          "pct": 1,
+          "level": "low"
+        },
+        "C4": {
+          "key": "achievement_striving",
+          "pct": 1,
+          "level": "low"
+        },
+        "C5": {
+          "key": "self_discipline",
+          "pct": 5.88847088602509,
+          "level": "low"
+        },
+        "C6": {
+          "key": "cautiousness",
+          "pct": 21.419533658147657,
+          "level": "low"
+        },
+        "E1": {
+          "key": "friendliness",
+          "pct": 21.981508523850408,
+          "level": "low"
+        },
+        "E2": {
+          "key": "gregariousness",
+          "pct": 60.22647281248504,
+          "level": "high"
+        },
+        "E3": {
+          "key": "assertiveness",
+          "pct": 13.161331704655908,
+          "level": "low"
+        },
+        "E4": {
+          "key": "activity_level",
+          "pct": 63.387950876213154,
+          "level": "high"
+        },
+        "E5": {
+          "key": "excitement_seeking",
+          "pct": 70.76878765562839,
+          "level": "high"
+        },
+        "E6": {
+          "key": "cheerfulness",
+          "pct": 11.953998059108926,
+          "level": "low"
+        },
+        "A1": {
+          "key": "trust",
+          "pct": 37.62420353556735,
+          "level": "low"
+        },
+        "A2": {
+          "key": "morality",
+          "pct": 1,
+          "level": "low"
+        },
+        "A3": {
+          "key": "altruism",
+          "pct": 1,
+          "level": "low"
+        },
+        "A4": {
+          "key": "cooperation",
+          "pct": 1,
+          "level": "low"
+        },
+        "A5": {
+          "key": "modesty",
+          "pct": 33.64020338320003,
+          "level": "low"
+        },
+        "A6": {
+          "key": "sympathy",
+          "pct": 2.8588563188529434,
+          "level": "low"
+        },
+        "N1": {
+          "key": "anxiety",
+          "pct": 56.00057904147229,
+          "level": "high"
+        },
+        "N2": {
+          "key": "anger",
+          "pct": 80.37525405921429,
+          "level": "high"
+        },
+        "N3": {
+          "key": "depression",
+          "pct": 76.72120101599137,
+          "level": "high"
+        },
+        "N4": {
+          "key": "self_consciousness",
+          "pct": 21.97787637601246,
+          "level": "low"
+        },
+        "N5": {
+          "key": "immoderation",
+          "pct": 67.45616643435892,
+          "level": "high"
+        },
+        "N6": {
+          "key": "vulnerability",
+          "pct": 71.39370970797859,
+          "level": "high"
+        }
+      }
+    },
+    {
+      "sex": "M",
+      "age": 19,
+      "domains": {
+        "O": 13.685506771241393,
+        "C": 31.58607630865876,
+        "E": 30.346141433742474,
+        "A": 7.000530670131738,
+        "N": 57.08276249551335
+      },
+      "domainLevels": {
+        "O": "low",
+        "C": "low",
+        "E": "low",
+        "A": "low",
+        "N": "high"
+      },
+      "facets": {
+        "O1": {
+          "key": "imagination",
+          "pct": 1,
+          "level": "low"
+        },
+        "O2": {
+          "key": "artistic_interests",
+          "pct": 19.74078933988463,
+          "level": "low"
+        },
+        "O3": {
+          "key": "emotionality",
+          "pct": 24.099352706391414,
+          "level": "low"
+        },
+        "O4": {
+          "key": "adventurousness",
+          "pct": 19.97958376810726,
+          "level": "low"
+        },
+        "O5": {
+          "key": "intellect",
+          "pct": 35.25316479859163,
+          "level": "low"
+        },
+        "O6": {
+          "key": "liberalism",
+          "pct": 82.62195546750115,
+          "level": "high"
+        },
+        "C1": {
+          "key": "self_efficacy",
+          "pct": 72.79858217662184,
+          "level": "high"
+        },
+        "C2": {
+          "key": "orderliness",
+          "pct": 24.2726187548121,
+          "level": "low"
+        },
+        "C3": {
+          "key": "dutifulness",
+          "pct": 35.32804525971227,
+          "level": "low"
+        },
+        "C4": {
+          "key": "achievement_striving",
+          "pct": 25.540989693713698,
+          "level": "low"
+        },
+        "C5": {
+          "key": "self_discipline",
+          "pct": 25.219675653669725,
+          "level": "low"
+        },
+        "C6": {
+          "key": "cautiousness",
+          "pct": 49.291784637406806,
+          "level": "average"
+        },
+        "E1": {
+          "key": "friendliness",
+          "pct": 33.70267757336387,
+          "level": "low"
+        },
+        "E2": {
+          "key": "gregariousness",
+          "pct": 48.03751750601572,
+          "level": "average"
+        },
+        "E3": {
+          "key": "assertiveness",
+          "pct": 14.215650615543609,
+          "level": "low"
+        },
+        "E4": {
+          "key": "activity_level",
+          "pct": 76.50426809157386,
+          "level": "high"
+        },
+        "E5": {
+          "key": "excitement_seeking",
+          "pct": 23.220863564900924,
+          "level": "low"
+        },
+        "E6": {
+          "key": "cheerfulness",
+          "pct": 27.453249614146245,
+          "level": "low"
+        },
+        "A1": {
+          "key": "trust",
+          "pct": 48.26427053074667,
+          "level": "average"
+        },
+        "A2": {
+          "key": "morality",
+          "pct": 1,
+          "level": "low"
+        },
+        "A3": {
+          "key": "altruism",
+          "pct": 24.000996577523438,
+          "level": "low"
+        },
+        "A4": {
+          "key": "cooperation",
+          "pct": 12.746758427400465,
+          "level": "low"
+        },
+        "A5": {
+          "key": "modesty",
+          "pct": 49.90967290281537,
+          "level": "average"
+        },
+        "A6": {
+          "key": "sympathy",
+          "pct": 20.42113294706786,
+          "level": "low"
+        },
+        "N1": {
+          "key": "anxiety",
+          "pct": 52.6491191897249,
+          "level": "average"
+        },
+        "N2": {
+          "key": "anger",
+          "pct": 66.42511720805783,
+          "level": "high"
+        },
+        "N3": {
+          "key": "depression",
+          "pct": 61.789937013869235,
+          "level": "high"
+        },
+        "N4": {
+          "key": "self_consciousness",
+          "pct": 20.45260193011552,
+          "level": "low"
+        },
+        "N5": {
+          "key": "immoderation",
+          "pct": 53.61080843810794,
+          "level": "average"
+        },
+        "N6": {
+          "key": "vulnerability",
+          "pct": 74.02138528133639,
+          "level": "high"
+        }
+      }
+    },
+    {
+      "sex": "M",
+      "age": 35,
+      "domains": {
+        "O": 13.262383714475419,
+        "C": 18.62283542366208,
+        "E": 34.10779114957646,
+        "A": 1.9889215690788262,
+        "N": 58.6632925696303
+      },
+      "domainLevels": {
+        "O": "low",
+        "C": "low",
+        "E": "low",
+        "A": "low",
+        "N": "high"
+      },
+      "facets": {
+        "O1": {
+          "key": "imagination",
+          "pct": 1,
+          "level": "low"
+        },
+        "O2": {
+          "key": "artistic_interests",
+          "pct": 14.832308817371768,
+          "level": "low"
+        },
+        "O3": {
+          "key": "emotionality",
+          "pct": 22.458638690321635,
+          "level": "low"
+        },
+        "O4": {
+          "key": "adventurousness",
+          "pct": 19.18624143043911,
+          "level": "low"
+        },
+        "O5": {
+          "key": "intellect",
+          "pct": 27.6351617847169,
+          "level": "low"
+        },
+        "O6": {
+          "key": "liberalism",
+          "pct": 79.99472618213304,
+          "level": "high"
+        },
+        "C1": {
+          "key": "self_efficacy",
+          "pct": 67.18081968991703,
+          "level": "high"
+        },
+        "C2": {
+          "key": "orderliness",
+          "pct": 18.490917605991513,
+          "level": "low"
+        },
+        "C3": {
+          "key": "dutifulness",
+          "pct": 28.94752897386354,
+          "level": "low"
+        },
+        "C4": {
+          "key": "achievement_striving",
+          "pct": 9.985264466537785,
+          "level": "low"
+        },
+        "C5": {
+          "key": "self_discipline",
+          "pct": 17.450496278627668,
+          "level": "low"
+        },
+        "C6": {
+          "key": "cautiousness",
+          "pct": 38.524355262005315,
+          "level": "low"
+        },
+        "E1": {
+          "key": "friendliness",
+          "pct": 37.84207122476397,
+          "level": "low"
+        },
+        "E2": {
+          "key": "gregariousness",
+          "pct": 55.874636258650355,
+          "level": "average"
+        },
+        "E3": {
+          "key": "assertiveness",
+          "pct": 10.136565617726376,
+          "level": "low"
+        },
+        "E4": {
+          "key": "activity_level",
+          "pct": 70.68785093930268,
+          "level": "high"
+        },
+        "E5": {
+          "key": "excitement_seeking",
+          "pct": 36.25782829248527,
+          "level": "low"
+        },
+        "E6": {
+          "key": "cheerfulness",
+          "pct": 27.560328329400278,
+          "level": "low"
+        },
+        "A1": {
+          "key": "trust",
+          "pct": 51.83212101876228,
+          "level": "average"
+        },
+        "A2": {
+          "key": "morality",
+          "pct": 1,
+          "level": "low"
+        },
+        "A3": {
+          "key": "altruism",
+          "pct": 22.561476501041227,
+          "level": "low"
+        },
+        "A4": {
+          "key": "cooperation",
+          "pct": 1.930347015846948,
+          "level": "low"
+        },
+        "A5": {
+          "key": "modesty",
+          "pct": 55.67124528467815,
+          "level": "average"
+        },
+        "A6": {
+          "key": "sympathy",
+          "pct": 21.651269458084244,
+          "level": "low"
+        },
+        "N1": {
+          "key": "anxiety",
+          "pct": 55.29153291804727,
+          "level": "average"
+        },
+        "N2": {
+          "key": "anger",
+          "pct": 68.23438372956855,
+          "level": "high"
+        },
+        "N3": {
+          "key": "depression",
+          "pct": 63.91248592040063,
+          "level": "high"
+        },
+        "N4": {
+          "key": "self_consciousness",
+          "pct": 22.421630518162374,
+          "level": "low"
+        },
+        "N5": {
+          "key": "immoderation",
+          "pct": 48.1804752623172,
+          "level": "average"
+        },
+        "N6": {
+          "key": "vulnerability",
+          "pct": 77.83259998736844,
+          "level": "high"
+        }
+      }
+    },
+    {
+      "sex": "F",
+      "age": 45,
+      "domains": {
+        "O": 13.911126418985958,
+        "C": 3.3327197813475493,
+        "E": 33.67165103930611,
+        "A": 1,
+        "N": 57.97121283557175
+      },
+      "domainLevels": {
+        "O": "low",
+        "C": "low",
+        "E": "low",
+        "A": "low",
+        "N": "high"
+      },
+      "facets": {
+        "O1": {
+          "key": "imagination",
+          "pct": 10.360356714265379,
+          "level": "low"
+        },
+        "O2": {
+          "key": "artistic_interests",
+          "pct": 4.715852924986692,
+          "level": "low"
+        },
+        "O3": {
+          "key": "emotionality",
+          "pct": 2.8703832788662282,
+          "level": "low"
+        },
+        "O4": {
+          "key": "adventurousness",
+          "pct": 24.517494263137962,
+          "level": "low"
+        },
+        "O5": {
+          "key": "intellect",
+          "pct": 41.55381543825371,
+          "level": "low"
+        },
+        "O6": {
+          "key": "liberalism",
+          "pct": 78.3577009501015,
+          "level": "high"
+        },
+        "C1": {
+          "key": "self_efficacy",
+          "pct": 58.20460260463966,
+          "level": "high"
+        },
+        "C2": {
+          "key": "orderliness",
+          "pct": 10.584587934414742,
+          "level": "low"
+        },
+        "C3": {
+          "key": "dutifulness",
+          "pct": 6.658667980323969,
+          "level": "low"
+        },
+        "C4": {
+          "key": "achievement_striving",
+          "pct": 1,
+          "level": "low"
+        },
+        "C5": {
+          "key": "self_discipline",
+          "pct": 7.803828113595117,
+          "level": "low"
+        },
+        "C6": {
+          "key": "cautiousness",
+          "pct": 28.43864330992932,
+          "level": "low"
+        },
+        "E1": {
+          "key": "friendliness",
+          "pct": 30.39634631695108,
+          "level": "low"
+        },
+        "E2": {
+          "key": "gregariousness",
+          "pct": 60.62166013810656,
+          "level": "high"
+        },
+        "E3": {
+          "key": "assertiveness",
+          "pct": 9.93135217539691,
+          "level": "low"
+        },
+        "E4": {
+          "key": "activity_level",
+          "pct": 59.9176047279949,
+          "level": "high"
+        },
+        "E5": {
+          "key": "excitement_seeking",
+          "pct": 59.520939775002205,
+          "level": "high"
+        },
+        "E6": {
+          "key": "cheerfulness",
+          "pct": 19.358490333522923,
+          "level": "low"
+        },
+        "A1": {
+          "key": "trust",
+          "pct": 42.04331273894502,
+          "level": "low"
+        },
+        "A2": {
+          "key": "morality",
+          "pct": 1,
+          "level": "low"
+        },
+        "A3": {
+          "key": "altruism",
+          "pct": 3.0005719548799163,
+          "level": "low"
+        },
+        "A4": {
+          "key": "cooperation",
+          "pct": 1,
+          "level": "low"
+        },
+        "A5": {
+          "key": "modesty",
+          "pct": 35.004933471059985,
+          "level": "low"
+        },
+        "A6": {
+          "key": "sympathy",
+          "pct": 1.9281728645480314,
+          "level": "low"
+        },
+        "N1": {
+          "key": "anxiety",
+          "pct": 49.521661225506534,
+          "level": "average"
+        },
+        "N2": {
+          "key": "anger",
+          "pct": 73.89765947675693,
+          "level": "high"
+        },
+        "N3": {
+          "key": "depression",
+          "pct": 66.99046841439826,
+          "level": "high"
+        },
+        "N4": {
+          "key": "self_consciousness",
+          "pct": 22.217219533720254,
+          "level": "low"
+        },
+        "N5": {
+          "key": "immoderation",
+          "pct": 50.19289330201485,
+          "level": "average"
+        },
+        "N6": {
+          "key": "vulnerability",
+          "pct": 68.86276893356091,
+          "level": "high"
+        }
+      }
+    }
+  ]
+}
